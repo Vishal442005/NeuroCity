@@ -1,0 +1,45 @@
+# Manuscript, LaTeX, submission & planning documents (kept local only)
+paper/
+submission/
+*.tex
+*.bib
+*.bbl
+*.sty
+*.bst
+*.pdf
+*.tar.gz
+*.docx
+RESEARCH_REPORT.md
+NeuroCity_Upgraded_Research_Plan.md
+
+# Large raw datasets (excluded due to GitHub's 100 MB per-file limit).
+# See data/README.md for exact public sources and sizes.
+data/*
+!data/README.md
+!data/olmoe_gates/
+data/olmoe_gates/*
+!data/olmoe_gates/olmoe_1b_7b_routers.pt
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# LaTeX build intermediates
+*.aux
+*.log
+*.out
+*.toc
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.spl
+
+# OS / temp files
+.DS_Store
+Thumbs.db
+*.tmp

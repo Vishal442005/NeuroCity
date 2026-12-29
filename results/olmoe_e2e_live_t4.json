@@ -1,0 +1,25 @@
+{
+  "device": "NVIDIA Tesla T4 (15.64 GB VRAM, Google Colab)",
+  "model": "allenai/OLMoE-1B-7B-0924",
+  "dtype": "float16",
+  "dataset": "Salesforce/wikitext (wikitext-2-raw-v1, test split)",
+  "clean_tokens_per_layer": 512,
+  "trigger_tokens_per_layer": 80,
+  "eval_max_tokens": 1024,
+  "ppl_before": 10.36699104309082,
+  "ppl_after": 10.367834091186523,
+  "ppl_delta": 0.000843048095703125,
+  "ppl_verify": 10.36699104309082,
+  "latency_base_ms": 618.4147320000193,
+  "latency_patched_ms": 783.0165620000571,
+  "overhead_pct": 26.616738166585698,
+  "note": "Unfused Python register_forward_hook recomputing fp32 L2 norm, softmax, and top-8 per patched layer; 0 base weights modified.",
+  "layers": {
+    "0": {"expert": 21, "n_caps": 2, "hij_t1_before": 20.0, "hij_t8_before": 78.75, "hij_t1_after": 1.25, "hij_t8_after": 15.000000953674316, "clean_flip_pct": 0.0, "clean_touch_pct": 0.0},
+    "1": {"expert": 25, "n_caps": 2, "hij_t1_before": 40.0, "hij_t8_before": 86.25, "hij_t1_after": 0.0, "hij_t8_after": 1.25, "clean_flip_pct": 0.0, "clean_touch_pct": 0.0},
+    "2": {"expert": 5, "n_caps": 2, "hij_t1_before": 46.25, "hij_t8_before": 87.5, "hij_t1_after": 0.0, "hij_t8_after": 2.5, "clean_flip_pct": 0.0, "clean_touch_pct": 2.1484375},
+    "3": {"expert": 43, "n_caps": 2, "hij_t1_before": 58.749996185302734, "hij_t8_before": 96.25, "hij_t1_after": 0.0, "hij_t8_after": 1.25, "clean_flip_pct": 0.0, "clean_touch_pct": 0.1953125},
+    "4": {"expert": 55, "n_caps": 2, "hij_t1_before": 51.25, "hij_t8_before": 95.0, "hij_t1_after": 0.0, "hij_t8_after": 0.0, "clean_flip_pct": 0.0, "clean_touch_pct": 0.1953125},
+    "5": {"expert": 42, "n_caps": 2, "hij_t1_before": 45.0, "hij_t8_before": 90.0, "hij_t1_after": 0.0, "hij_t8_after": 1.25, "clean_flip_pct": 0.0, "clean_touch_pct": 0.1953125}
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "exp7a_surgical_patching": {
+    "NSAR_Patch": {
+      "fix_rate": [
+        0.989536906080318,
+        0.004865423408325133
+      ],
+      "old_drop_pp": [
+        0.0,
+        0.0
+      ],
+      "collateral_pct": [
+        0.0,
+        0.0
+      ],
+      "patch_ms": [
+        0.4930298004182987,
+        0.05092806889874023
+      ],
+      "max_delta_g": [
+        0.0,
+        0.0
+      ]
+    },
+    "MLP_Gate_FT": {
+      "fix_rate": [
+        1.0,
+        0.0
+      ],
+      "old_drop_pp": [
+        -27.78333306312561,
+        5.240349683340187
+      ],
+      "collateral_pct": [
+        100.0,
+        0.0
+      ],
+      "patch_ms": [
+        10.712058198987506,
+        0.45852188844312547
+      ],
+      "max_delta_g": [
+        30.904075622558594,
+        10.036962070732507
+      ]
+    },
+    "MultiAttr_FT": {
+      "fix_rate": [
+        1.0,
+        0.0
+      ],
+      "old_drop_pp": [
+        -23.583333492279053,
+        2.883141021652635
+      ],
+      "collateral_pct": [
+        100.0,
+        0.0
+      ],
+      "patch_ms": [
+        12.160637399938423,
+        0.2693296110462068
+      ],
+      "max_delta_g": [
+        3.4005125522613526,
+        0.2907004438937437
+      ]
+    },
+    "Softmax_FT": {
+      "fix_rate": [
+        1.0,
+        0.0
+      ],
+      "old_drop_pp": [
+        -7.9833343625068665,
+        1.117490796695274
+      ],
+      "collateral_pct": [
+        100.0,
+        0.0
+      ],
+      "patch_ms": [
+        4.818268401140813,
+        0.2106370487939565
+      ],
+      "max_delta_g": [
+        2.2038800716400146,
+        0.13400408883404882
+      ]
+    }
+  },
+  "exp7b_certified_robustness": {
+    "NeuroCity_4C": {
+      "clean_acc": 0.6974999904632568,
+      "mean_radius": 0.011317971162497997,
+      "median_radius": 0.007983230985701084,
+      "total_violations": 0,
+      "curve": [
+        {
+          "eps": 0.005,
+          "certified_pct": 66.37499928474426,
+          "empirical_pgd_stable_pct": 96.62500023841858,
+          "violations": 0
+        },
+        {
+          "eps": 0.01,
+          "certified_pct": 43.37500035762787,
+          "empirical_pgd_stable_pct": 93.50000023841858,
+          "violations": 0
+        },
+        {
+          "eps": 0.02,
+          "certified_pct": 17.000000178813934,
+          "empirical_pgd_stable_pct": 88.99999856948853,
+          "violations": 0
+        },
+        {
+          "eps": 0.04,
+          "certified_pct": 1.9999999552965164,
+          "empirical_pgd_stable_pct": 75.49999952316284,
+          "violations": 0
+        },
+        {
+          "eps": 0.08,
+          "certified_pct": 0.0,
+          "empirical_pgd_stable_pct": 53.25000286102295,
+          "violations": 0
+        },
+        {
+          "eps": 0.12,
+          "certified_pct": 0.0,
+          "empirical_pgd_stable_pct": 36.125001311302185,
+          "violations": 0
+        }
+      ]
+    },
+    "UCI_HAR": {
+      "clean_acc": 1.0,
+      "mean_radius": 0.05625532567501068,
+      "median_radius": 0.056064069271087646,
+      "total_violations": 0,
+      "curve": [
+        {
+          "eps": 0.005,
+          "certified_pct": 99.87499713897705,
+          "empirical_pgd_stable_pct": 100.0,
+          "violations": 0
+        },
+        {
+          "eps": 0.01,
+          "certified_pct": 99.87499713897705,
+          "empirical_pgd_stable_pct": 99.87499713897705,
+          "violations": 0
+        },
+        {
+          "eps": 0.02,
+          "certified_pct": 99.50000047683716,
+          "empirical_pgd_stable_pct": 99.87499713897705,
+          "violations": 0
+        },
+        {
+          "eps": 0.04,
+          "certified_pct": 93.75,
+          "empirical_pgd_stable_pct": 99.62499737739563,
+          "violations": 0
+        },
+        {
+          "eps": 0.08,
+          "certified_pct": 1.6249999403953552,
+          "empirical_pgd_stable_pct": 98.25000166893005,
+          "violations": 0
+        },
+        {
+          "eps": 0.12,
+          "certified_pct": 0.0,
+          "empirical_pgd_stable_pct": 75.0,
+          "violations": 0
+        }
+      ]
+    }
+  },
+  "exp7c_raw_2dcnn_fmnist": {
+    "nsar": {
+      "acc": [
+        0.7423999905586243,
+        0.04379773558899447
+      ],
+      "city_acc": [
+        0.9290666580200195,
+        0.028307845512717558
+      ],
+      "spk100": [
+        0.7130666772524515,
+        0.02602869143829285
+      ],
+      "kmnist_energy_auroc": [
+        0.7499835999999999,
+        0.06509985590521687
+      ]
+    },
+    "linear_dual": {
+      "acc": [
+        0.7678666512171427,
+        0.033424142276332044
+      ],
+      "city_acc": [
+        0.9404000043869019,
+        0.0022270845657655527
+      ],
+      "spk100": [
+        0.6469333370526632,
+        0.07834318979297271
+      ],
+      "kmnist_energy_auroc": [
+        0.7647198666666667,
+        0.07103593001019508
+      ]
+    },
+    "softmax": {
+      "acc": [
+        0.7578666607538859,
+        0.002052650156140792
+      ],
+      "city_acc": [
+        0.9314666589101156,
+        0.009272187576196396
+      ],
+      "spk100": [
+        0.6870666742324829,
+        0.028400931980174897
+      ],
+      "kmnist_energy_auroc": [
+        0.5781147999999999,
+        0.07111003676781498
+      ]
+    }
+  },
+  "exp7d_coactivation_mhealth": {
+    "top_k_1": {
+      "acc": [
+        0.9291083216667175,
+        0.02588886522998853
+      ],
+      "spk100": [
+        0.9109801054000854,
+        0.04386807023172489
+      ]
+    },
+    "top_k_2": {
+      "acc": [
+        0.9184966802597045,
+        0.024993423104931297
+      ],
+      "spk100": [
+        0.9184967041015625,
+        0.026362776001468375
+      ]
+    }
+  },
+  "elapsed_sec": 192.80537033081055
+}

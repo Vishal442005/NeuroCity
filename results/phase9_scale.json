@@ -1,0 +1,232 @@
+{
+  "exp9a_olmoe_real": {
+    "layer_0": {
+      "shape": [
+        64,
+        2048
+      ],
+      "patch_params_floats": 2050,
+      "router_params_floats": 131072,
+      "overhead_pct": 1.56402587890625,
+      "bad_hijack_before_pct": 100.0,
+      "bad_top8_before_pct": 100.0,
+      "nsar_patch": {
+        "bad_top1_after_pct": 0.0,
+        "bad_top8_after_pct": 0.0,
+        "clean_top1_flip_pct": 0.0,
+        "clean_touched_pct": 0.0,
+        "time_ms": 0.8851469974615611,
+        "delta": 0.2720530766248703,
+        "beta": 2.976912260055542,
+        "mean_cert_radius": 0.056667495518922806
+      },
+      "weight_ft": {
+        "bad_top1_after_pct": 0.0,
+        "bad_top8_after_pct": 100.0,
+        "clean_top1_flip_pct": 23.781250417232513,
+        "clean_touched_pct": 100.0,
+        "time_ms": 19.013878001715057
+      }
+    },
+    "layer_1": {
+      "shape": [
+        64,
+        2048
+      ],
+      "patch_params_floats": 2050,
+      "router_params_floats": 131072,
+      "overhead_pct": 1.56402587890625,
+      "bad_hijack_before_pct": 100.0,
+      "bad_top8_before_pct": 100.0,
+      "nsar_patch": {
+        "bad_top1_after_pct": 0.0,
+        "bad_top8_after_pct": 0.0,
+        "clean_top1_flip_pct": 0.0,
+        "clean_touched_pct": 0.0,
+        "time_ms": 0.6958230005693622,
+        "delta": 0.2633887815475464,
+        "beta": 2.431830883026123,
+        "mean_cert_radius": 0.06569774448871613
+      },
+      "weight_ft": {
+        "bad_top1_after_pct": 0.0,
+        "bad_top8_after_pct": 100.0,
+        "clean_top1_flip_pct": 35.18750071525574,
+        "clean_touched_pct": 100.0,
+        "time_ms": 19.89286699972581
+      }
+    },
+    "layer_2": {
+      "shape": [
+        64,
+        2048
+      ],
+      "patch_params_floats": 2050,
+      "router_params_floats": 131072,
+      "overhead_pct": 1.56402587890625,
+      "bad_hijack_before_pct": 100.0,
+      "bad_top8_before_pct": 100.0,
+      "nsar_patch": {
+        "bad_top1_after_pct": 0.0,
+        "bad_top8_after_pct": 0.0,
+        "clean_top1_flip_pct": 0.0,
+        "clean_touched_pct": 0.0,
+        "time_ms": 0.7187139999587089,
+        "delta": 0.2664154011011124,
+        "beta": 2.283482074737549,
+        "mean_cert_radius": 0.05878622829914093
+      },
+      "weight_ft": {
+        "bad_top1_after_pct": 0.0,
+        "bad_top8_after_pct": 100.0,
+        "clean_top1_flip_pct": 40.74999988079071,
+        "clean_touched_pct": 100.0,
+        "time_ms": 18.25560099678114
+      }
+    },
+    "layer_3": {
+      "shape": [
+        64,
+        2048
+      ],
+      "patch_params_floats": 2050,
+      "router_params_floats": 131072,
+      "overhead_pct": 1.56402587890625,
+      "bad_hijack_before_pct": 100.0,
+      "bad_top8_before_pct": 100.0,
+      "nsar_patch": {
+        "bad_top1_after_pct": 0.0,
+        "bad_top8_after_pct": 0.0,
+        "clean_top1_flip_pct": 0.0,
+        "clean_touched_pct": 0.0,
+        "time_ms": 1.408084004651755,
+        "delta": 0.262613742351532,
+        "beta": 2.1860885620117188,
+        "mean_cert_radius": 0.05397116020321846
+      },
+      "weight_ft": {
+        "bad_top1_after_pct": 0.0,
+        "bad_top8_after_pct": 100.0,
+        "clean_top1_flip_pct": 37.59374916553497,
+        "clean_touched_pct": 100.0,
+        "time_ms": 18.096941996191163
+      }
+    },
+    "layer_4": {
+      "shape": [
+        64,
+        2048
+      ],
+      "patch_params_floats": 2050,
+      "router_params_floats": 131072,
+      "overhead_pct": 1.56402587890625,
+      "bad_hijack_before_pct": 100.0,
+      "bad_top8_before_pct": 100.0,
+      "nsar_patch": {
+        "bad_top1_after_pct": 0.0,
+        "bad_top8_after_pct": 0.0,
+        "clean_top1_flip_pct": 0.0,
+        "clean_touched_pct": 0.0,
+        "time_ms": 0.6896160048199818,
+        "delta": 0.26695683479309085,
+        "beta": 2.0737273693084717,
+        "mean_cert_radius": 0.04737553000450134
+      },
+      "weight_ft": {
+        "bad_top1_after_pct": 0.0,
+        "bad_top8_after_pct": 100.0,
+        "clean_top1_flip_pct": 46.50000035762787,
+        "clean_touched_pct": 100.0,
+        "time_ms": 20.121533998462837
+      }
+    },
+    "layer_5": {
+      "shape": [
+        64,
+        2048
+      ],
+      "patch_params_floats": 2050,
+      "router_params_floats": 131072,
+      "overhead_pct": 1.56402587890625,
+      "bad_hijack_before_pct": 100.0,
+      "bad_top8_before_pct": 100.0,
+      "nsar_patch": {
+        "bad_top1_after_pct": 0.0,
+        "bad_top8_after_pct": 0.0,
+        "clean_top1_flip_pct": 0.0,
+        "clean_touched_pct": 0.0,
+        "time_ms": 0.6950540046091191,
+        "delta": 0.27522928893566134,
+        "beta": 1.9582853317260742,
+        "mean_cert_radius": 0.04726431891322136
+      },
+      "weight_ft": {
+        "bad_top1_after_pct": 0.0,
+        "bad_top8_after_pct": 100.0,
+        "clean_top1_flip_pct": 60.43750047683716,
+        "clean_touched_pct": 100.0,
+        "time_ms": 18.829079999704845
+      }
+    }
+  },
+  "exp9b_cifar100": {
+    "nsar_relu": {
+      "acc": [
+        0.2814999967813492,
+        0.0056568446400109195
+      ],
+      "macro_f1": [
+        0.2598795098519317,
+        0.00819363102714195
+      ],
+      "city_acc": [
+        0.4087499976158142,
+        0.014142122136739427
+      ],
+      "spk100": [
+        0.26474998891353607,
+        0.01767767374434854
+      ],
+      "cert_mean_r_glob": 0.010686270892620087,
+      "cert_mean_r_loc": 0.04886776953935623,
+      "cert_violations": 0
+    },
+    "linear_dual": {
+      "acc": [
+        0.2929999977350235,
+        0.01661700615472338
+      ],
+      "macro_f1": [
+        0.27393603744199224,
+        0.012903955800669857
+      ],
+      "city_acc": [
+        0.4205000102519989,
+        0.006363963390902444
+      ],
+      "spk100": [
+        0.16837500035762787,
+        0.0019445502231713735
+      ]
+    },
+    "softmax": {
+      "acc": [
+        0.2837499976158142,
+        0.006010393478744555
+      ],
+      "macro_f1": [
+        0.2638043257291106,
+        0.005526304048272475
+      ],
+      "city_acc": [
+        0.4178749918937683,
+        0.007601394863182293
+      ],
+      "spk100": [
+        0.19175000488758087,
+        0.01166725919217973
+      ]
+    }
+  },
+  "elapsed_sec": 871.7859263420105
+}
